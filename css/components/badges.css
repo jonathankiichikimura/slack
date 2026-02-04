@@ -1,0 +1,11 @@
+.badges{
+  width: 8px;
+  height: 8px;
+}
+
+.online-badges {
+  background-color: #1DE5BD;
+}
+.offline-badges {
+  background-color: #A59CA4;
+}

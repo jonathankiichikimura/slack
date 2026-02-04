@@ -1,0 +1,37 @@
+.sidebar {
+  padding: 16px;
+  color: white;
+  height: 100%;
+}
+
+.sidebar-primary {
+  background-color: #271C26
+}
+
+.sidebar-secondary {
+  background-color: #4B3949;
+}
+
+.sidebar h1 {
+  font-size: 24px;
+}
+
+.sidebar h2 {
+  font-size: 20px;
+}
+
+.sidebar h3 {
+  font-size: 16px;
+}
+
+.active {
+  opacity: 1;
+}
+
+.inactive {
+  opacity: 0.5;
+}
+
+.channel {
+  font-size: 14px;
+}

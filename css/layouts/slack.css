@@ -1,0 +1,6 @@
+/* TODO: slack layout */
+.grids {
+  display: grid;
+  grid-template-columns: 5.5% 14.5% 80%;
+  gap: 0px;
+}
